@@ -21,7 +21,7 @@ The app window has two sections : the Viewer itself, and a Navigation control th
 
 This is a screen shot of our existing display :
 
-![](existing-software-snapshot.png)
+![](images/existing-software-snapshot.png)
 
 We don't wish to replicate this entirely. The following wireframes indicate the aspects we're most interested in for the POC.
 
