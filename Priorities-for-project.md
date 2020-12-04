@@ -6,7 +6,7 @@ The notes we've put together to describe the Viewer, really refer to a 'complete
 
 Our priorities (negotiable!) would be 
 
-1. Displaying one time-varying image, updating at a respectable rate eg 10-per-second. Working on Windows and Linux. Preferably using WinUI, but we're happy to work with UWP if that's a 'safer' option for the time being. The Viewer should be a distinct component packaged as a UserControl in a separate DLL, rather than being baked into the App project. 
+1. Displaying one time-varying image, updating at a respectable rate eg 10-per-second. Working on Windows, Linux and Android. Preferably using WinUI, but we're happy to work with UWP if that's a 'safer' option for the time being. The Viewer should be a distinct component packaged as a UserControl in a separate DLL, rather than being baked into the App project. 
 
 1. Drawing a single time-varying 'profile' graph underneath the image, with the profile position indicated by an overlaid horizontal line. <br> <br> <i>The graph could be drawn either with 'graphic objects' on a Canvas (Line etc, with coordinates data-bound to the ViewModel) or with SkiaSharp if Matteo fancies using that instead. Might be nice to demonstrate it working both ways so we can compare and contrast ?</i>
 
