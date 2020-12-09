@@ -12,9 +12,9 @@ After a source code change, and running the app again,
 sometimes changes haven't been applied ?
 
 Image display, and Profiles
-  All with UWP ?? : WriteableBitmap ; Canvas / Line etc
-  All with Skia ??
-  Mixture ?? eg WriteableBitmap for image, Skia for graphs ??
+- All with UWP ?? : WriteableBitmap ; Canvas / Line etc
+- All with Skia ??
+- Mixture ?? eg WriteableBitmap for image, Skia for graphs ??
 
 Skia support in WinUI ??
   Simple text project had version incompatibilities ...
@@ -23,59 +23,56 @@ Syncfusion UWP books in our Teams, or in our private GitHub ?
 
 UWP end-of-life ???
 https://nicksnettravels.builttoroam.com/net5-crossplatform/
-Microsoft hasn't confirmed this (and in much the same way that Silverlight was never discontinued, I doubt anyone will say this) but UWP as it stands today is effectively end-of-life. I doubt it will get NetStandard 2.1 or .NET 5 support.
+- 'Microsoft hasn't confirmed this (and in much the same way that Silverlight was never discontinued, I doubt anyone will say this) but UWP as it stands today is effectively end-of-life. I doubt it will get NetStandard 2.1 or .NET 5 support.'
 
 ---------------------
 
 Skeleton : 
-  Dependency Injection
+- Dependency Injection
     Services configured in 'App.Loaded'
     Working with XUnit tests ; statics ??
-  Writing 'log' messages
+- Writing 'log' messages
     System.Diagnostics.Debug 
     Scrolling window in the app ?
     Enabling categories of messages etc
-  Handling uncaught exceptions
-  Timer at the 'app' level ?
-  Messenger, or MediatR ?
+- Handling uncaught exceptions
+- Timer at the 'app' level ?
+- Toolkit Messenger, or MediatR ?
 
 -----------------------------
 
 View Models structure
 
-  Parent-Child nesting, with links back to parent
+    Parent-Child nesting, with links back to parent
 
-  DisplayPanel
-    Source
-      SourceSettings
-      ProfileDisplaySettings
-    ImagePresentationSettings
-    UserPreferences
+    DisplayPanel
+      Source
+        SourceSettings
+        ProfileDisplaySettings
+      ImagePresentationSettings
+      UserPreferences
 
-  Events ...
+    Events ...
 
-    New image acquired
-    Setting changed
-    Profile Display position changed
+      New image acquired
+      Setting changed
+      Profile Display position changed
 
-    Hmm - centralised dispatch, via a 'hub' ???
-    Or maybe just rely on INotifyPropertyChanged ??
+      Hmm - centralised dispatch, via a 'hub' ???
+      Or maybe just rely on INotifyPropertyChanged ??
 
-  Timer - created in 'App' ?? or per ViewModel ??
+    Timer - created in 'App' ?? or per ViewModel ??
 
-  Handling 'Loaded' and 'Unloaded' events ??
+    Handling 'Loaded' and 'Unloaded' events ??
 
 --------------------------
 
-  IDisplayPanelViewModel etc ... worth it ?
-  Interfaces useful when initially thinking things through,
-  but possibly little benefit now if we're building a tree
-  of concrete classes ...
+IDisplayPanelViewModel etc ... worth it ?
+- Interfaces useful when initially thinking things through, but possibly little benefit now if we're building a tree of concrete classes ?
+- Actually, good to keep them in (and also represent 'Parent' back links as Interfaces) because that will allow better tests, with Moq.
 
----------------
-
-  IIntensityMap etc - still useful as we'll plug in
-  improved implementations over time ...
+IIntensityMap etc
+- Yes, still useful as we'll plug in improved implementations over time ...
 
 
 
