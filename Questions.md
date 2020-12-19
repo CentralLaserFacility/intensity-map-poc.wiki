@@ -80,7 +80,7 @@ Strange issues that have come up (19/Dec):
 - The 'dynamic images' demo shows up timing glitches, relating to the amount of time it takes to replace the content of a WriteableBitmap PixelBuffer. Seems to vary between 3mS and as much as 150mS ; happens consistently when the update rate is about 30 fps, but often improves (!!??) when the update rate is made faster eg 50 fps. The doesn't seem to be related to GC, as memory usage is showing as constant. Will make a simplified standalone UWP app to demonstrate this.
 - When the tree of directories in the Git Working Copy is copied to a different root directory, eg C:\tmp, the solution fails to build, because absolute paths are being used to specify some of the .csproj files.
 - VS2019 (preview) freezes quite a lot, particularly when updating intellisense, when performing a Rename, or navigating to a Definition. Sometimes for 20 seconds. This doesn't happen in *any* other solutions, even ones with many more projects.
-- The XAML designer shows unexpected syntax errors when importing a <UserControl>. However the project compiles and runs OK. After a few minutes of inactivity the squigglies sometimes go away. But then they come back ??
+- The XAML designer shows unexpected syntax errors when importing a <UserControl>. However the project compiles and runs OK. After a few minutes of inactivity the squigglies sometimes go away. But then they come back ?? The initial spurious error seems to be 'the type UserControl does not support direct content'.
 - For example, IntensityMapTestPage.xaml, 'The type UserControl does not support direct content', 28 errors ...
 
 Minor quirks:
