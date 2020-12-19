@@ -74,5 +74,14 @@ IDisplayPanelViewModel etc ... worth it ?
 IIntensityMap etc
 - Yes, still useful as we'll plug in improved implementations over time ...
 
+--------------------------------------
+
+Strange issues that have come up (19/Dec):
+- The 'dynamic images' demo shows up timing glitches, relating to the amount of time it takes to replace the content of a WriteableBitmap PixelBuffer. Seems to vary between 3mS and as much as 150mS ; happens consistently when the update rate is about 30 fps, but often improves (!!??) when the update rate is made faster eg 50 fps. The doesn't seem to be related to GC, as memory usage is showing as constant. Will make a simplified standalone UWP app to demonstrate this.
+- When the tree of directories in the Git Working Copy is copied to a different root directory, eg C:\tmp, the solution fails to build, because absolute paths are being used to specify some of the .csproj files.
+- VS2019 (preview) freezes quite a lot, particularly when updating intellisense and when performing a Rename.
+- The XAML designer shows unexpected syntax errors when importing a <UserControl>. However the project compiles and runs OK.
+
+
 
 
