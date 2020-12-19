@@ -81,9 +81,12 @@ Strange issues that have come up (19/Dec):
 - When the tree of directories in the Git Working Copy is copied to a different root directory, eg C:\tmp, the solution fails to build, because absolute paths are being used to specify some of the .csproj files.
 - VS2019 (preview) freezes quite a lot, particularly when updating intellisense and when performing a Rename.
 - The XAML designer shows unexpected syntax errors when importing a <UserControl>. However the project compiles and runs OK.
+- For example, IntensityMapTestPage.xaml, 'The type UserControl does not support direct content', 28 errors ...
 
 Minor quirks:
 - When a branch is checked out, the 'Startup Project' has been set to ViewModels, which isn't useful.
 - The Skia.Wpf project fails to build because 'Microsoft.Xaml.Interactivity' not found ; however installing 'Microsoft.Xaml.Behaviors.Wpf' (1.1.19) doesn't fix the problem, the reference is show with a yellow warning triangle (and come to that, how do you find out what that means??).
 - VS2019 says ''Based on your solution, need to install extra components'. But the extra ones it would install don't seem relevant ??
 - Toolbar in VS2019 indicates 'Ready' (at the left) even when another (animated) icon shows ongoing activity.
+
+The project structure is pretty confusing - we can simplify it by removing the old original version () ??
